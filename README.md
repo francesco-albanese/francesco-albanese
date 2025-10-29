@@ -12,10 +12,10 @@ I have served as a **Full Stack Tech Lead**, **Staff Engineer**, and **Senior St
 
 ## What Gets Me Excited 🚀
 
-- 🤖 **AI and LLMs** - neural networks and ML geeks
-- ⚡ **Functional programming** - obsessed with Effect-TS
+- 🤖 **AI and LLMs** - neural networks and ML geekeries
+- ⚡ **Functional programming** - Effect-TS , fp-ts
 - 🎮 **Video gaming** - PS5 enthusiast
-- 📈 **Stock markets** - trading and financial systems
+- 📈 **Stock markets** - trading and financial systems, securities lending
 - 🍰 **Baking** - precision meets creativity
 - 🔬 **Science in general** - genuinely curious about everything
 
@@ -37,4 +37,4 @@ My favourite YouTube channels:
 - [Matt Pocock](https://www.youtube.com/@mattpocockuk) - TypeScript wizardry
 - [Tech With Tim](https://www.youtube.com/@TechWithTim) - Python and software engineering
 - [Naked Science](https://www.youtube.com/@NakedScience) - Science documentaries
-- [gameranx](https://www.youtube.com/@gameranx) - Gaming news and culture
+- [gameranx](https://www.youtube.com/@gameranx) - Gaming news
